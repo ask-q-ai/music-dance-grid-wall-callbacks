@@ -1,0 +1,16 @@
+{
+  "version": "1",
+  "kind": "visman",
+  "id": "music-dance-grid-wall-callbacks",
+  "name": "Music Dance Grid Wall Callbacks",
+  "description": "Standalone music dance grid wall callbacks scene package for the VisMan marketplace migration batch.",
+  "entry": "scene.yaml",
+  "tags": [
+    "music",
+    "callbacks",
+    "scene"
+  ],
+  "sources": [
+    "scene.yaml"
+  ]
+}
